@@ -1,16 +1,26 @@
-/* Siempre en la línea 1 del archivo CSS */
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Roboto+Condensed:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap');
 
-body {
-  font-family: 'Poppins', sans-serif;
-  
-}
-
-h1 {
-  font-family: 'Roboto Condensed', sans-serif;
-}
-* {
+*{
   margin: 0;
   padding: 0;
-  box-sizing: border-box; /* El padding y el borde se calculan DENTRO del width y height */
+  box-sizing: border-box;
+
+}
+body{
+  font-family: 'Montserrat' sans-serif;
+}
+header{
+ background-color: #303030;
+ padding: 15px 40px;
+ display:flex;
+ align-items: center;
+ justify-content: space-between;
+}
+.logo{
+  height: 50px;
+  
+}
+.lupa{
+  height: 35px;
+  width: 35px;
 }
